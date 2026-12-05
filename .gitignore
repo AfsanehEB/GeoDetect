@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pt
+*.pth
+*.out
+data/*
+!data/flickr30k_test.json
+results/
+logs/
